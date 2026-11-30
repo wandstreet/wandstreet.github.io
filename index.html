@@ -3,17 +3,80 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Wand Street</title>
+<title>Wand Street: Idle Tycoon</title>
+<meta name="description" content="Grow a street of magic shops. A free idle tycoon game, coming soon to Android.">
+<meta property="og:title" content="Wand Street: Idle Tycoon">
+<meta property="og:description" content="Grow a street of magic shops. Coming soon to Android.">
+<meta property="og:image" content="https://wandstreet.github.io/img/feature.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
 <style>
-  body { font-family: Georgia, serif; max-width: 720px; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #222; background: #fbf8f2; }
-  h1 { font-family: Arial, sans-serif; }
+/* Layout: banner picture, name and status, film, four shop-window pictures, how it plays, counter footer. */
+@font-face { font-family: Title; src: url(fonts/title.ttf); font-display: swap; }
+@font-face { font-family: Body; src: url(fonts/body.ttf); font-display: swap; }
+@font-face { font-family: Body; font-weight: 700; src: url(fonts/body-bold.ttf); font-display: swap; }
+:root {
+  --parchment: #FFF6DE; --ink: #183B49; --teal: #05555C; --gold: #FBD55E; --coral: #F87F64;
+  --display: Title, Georgia, serif; --text: Body, Verdana, sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--parchment); color: var(--ink); font: 1.1rem/1.6 var(--text); }
+.awning { height: 28px; background: repeating-linear-gradient(90deg, var(--coral) 0 40px, #FFF 40px 80px); border-bottom: 4px solid var(--gold); }
+.wrap { max-width: 1040px; margin: 0 auto; padding-inline: 16px; }
+.hero { display: block; width: 100%; height: auto; border-bottom: 4px solid var(--gold); }
+h1, h2 { font-family: var(--display); line-height: 1.15; margin: 0; text-wrap: balance; }
+h1 { font-size: clamp(1.8rem, 5vw, 3rem); }
+h2 { font-size: 1.6rem; }
+p { margin: 0; max-width: 62ch; }
+main { display: grid; gap: 48px; padding-block: 40px 56px; }
+section { display: grid; gap: 16px; min-width: 0; }
+.status { justify-self: start; background: var(--teal); color: #FFF; border: 3px solid var(--gold); border-radius: 10px; padding: 10px 20px; font-family: var(--display); font-size: 1.15rem; }
+video { display: block; width: 100%; aspect-ratio: 16/9; background: var(--ink); }
+.shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.shots img { display: block; width: 100%; height: auto; border-radius: 10px; }
+dl { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px 40px; margin: 0; }
+dt { font-weight: 700; } dd { margin: 0; }
+footer { background: var(--teal); color: #FFF; padding-block: 28px; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+footer a { color: var(--gold); overflow-wrap: anywhere; }
+a:focus-visible, video:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
+@media (max-width: 700px) { .shots { grid-template-columns: repeat(2, 1fr); } dl { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
-
-<h1>Wand Street: Idle Tycoon</h1>
-<p>A cosy idle game about a wizard's shop on a street that keeps growing. Coming soon to Android.</p>
-<p><a href="privacy/">Privacy policy</a> · <a href="privacy/#fr">Politique de confidentialité</a></p>
-
+<div class="awning" aria-hidden="true"></div>
+<img class="hero wrap" style="padding:0" src="img/feature.jpg" width="1024" height="500" alt="Gus the wizard laughing with his raven, Pepper, beside the Wand Street: Idle Tycoon sign">
+<main class="wrap">
+  <section>
+    <h1>One potion shop. A whole village to own.</h1>
+    <p>Build up a crooked street of magic shops, hire helpers to run them, and come back to see what they earned while you were away.</p>
+    <p class="status">Coming soon to Google Play</p>
+  </section>
+  <section>
+    <h2>From the game</h2>
+    <div class="shots">
+      <img src="img/shot-1.jpg" width="540" height="960" loading="lazy" alt="Run a street of magic shops">
+      <img src="img/shot-2.jpg" width="540" height="960" loading="lazy" alt="Hire familiar helpers">
+      <img src="img/shot-3.jpg" width="540" height="960" loading="lazy" alt="Expand your business to all the streets">
+      <img src="img/shot-5.jpg" width="540" height="960" loading="lazy" alt="Take part in many rotating fairs">
+    </div>
+  </section>
+  <section>
+    <h2>How it plays</h2>
+    <dl>
+      <div><dt>Buy shops, never tap to earn</dt><dd>Eight kinds of shop on a street, bought one, ten or as many as you can afford.</dd></div>
+      <div><dt>Earn while away</dt><dd>Your shops keep selling for up to 8 hours after you leave.</dd></div>
+      <div><dt>Open five streets</dt><dd>Wands, familiars, brooms and crystals, each street with its own activity.</dd></div>
+      <div><dt>Start over stronger</dt><dd>Restart a street for Arcana and climb further every time.</dd></div>
+    </dl>
+    <p>Free to play. Contains optional reward ads and optional purchases.</p>
+  </section>
+</main>
+<footer><div class="wrap">
+  <span>Paquet Studio</span>
+  <a href="mailto:charles.belanger.paquet@hotmail.ca">charles.belanger.paquet@hotmail.ca</a>
+  <a href="privacy/">Privacy policy</a>
+  <a href="privacy/#fr" lang="fr">Politique de confidentialité</a>
+</div></footer>
 </body>
 </html>
