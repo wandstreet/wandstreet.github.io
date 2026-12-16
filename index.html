@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wand Street: Idle Tycoon</title>
-<meta name="description" content="Grow a street of magic shops. A free idle tycoon game, coming soon to Android.">
+<meta name="description" content="Grow a street of magic shops. A free idle tycoon game for Android, on Google Play.">
 <meta property="og:title" content="Wand Street: Idle Tycoon">
-<meta property="og:description" content="Grow a street of magic shops. Coming soon to Android.">
+<meta property="og:description" content="Grow a street of magic shops. Free on Google Play.">
 <meta property="og:image" content="https://wandstreet.github.io/img/feature.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
@@ -30,7 +30,7 @@ h2 { font-size: 1.6rem; }
 p { margin: 0; max-width: 62ch; }
 main { display: grid; gap: 48px; padding-block: 40px 56px; }
 section { display: grid; gap: 16px; min-width: 0; }
-.status { justify-self: start; background: var(--teal); color: #FFF; border: 3px solid var(--gold); border-radius: 10px; padding: 10px 20px; font-family: var(--display); font-size: 1.15rem; }
+.status { justify-self: start; text-decoration: none; background: var(--teal); color: #FFF; border: 3px solid var(--gold); border-radius: 10px; padding: 10px 20px; font-family: var(--display); font-size: 1.15rem; }
 video { display: block; width: 100%; aspect-ratio: 16/9; background: var(--ink); }
 .shots { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 .shots img { display: block; width: 100%; height: auto; border-radius: 10px; }
@@ -39,6 +39,7 @@ dt { font-weight: 700; } dd { margin: 0; }
 footer { background: var(--teal); color: #FFF; padding-block: 28px; }
 footer .wrap { display: flex; flex-wrap: wrap; gap: 8px 28px; }
 footer a { color: var(--gold); overflow-wrap: anywhere; }
+.status:hover { background: var(--ink); }
 a:focus-visible, video:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; }
 @media (max-width: 700px) { .shots { grid-template-columns: repeat(2, 1fr); } dl { grid-template-columns: 1fr; } }
 </style>
@@ -50,7 +51,11 @@ a:focus-visible, video:focus-visible { outline: 3px solid var(--coral); outline-
   <section>
     <h1>One potion shop. A whole village to own.</h1>
     <p>Build up a crooked street of magic shops, hire helpers to run them, and come back to see what they earned while you were away.</p>
-    <p class="status">Coming soon to Google Play</p>
+    <a class="status" href="https://play.google.com/store/apps/details?id=com.wandstreet.idletycoon">Get it free on Google Play</a>
+  </section>
+  <section>
+    <h2>Watch the trailer</h2>
+    <video controls playsinline preload="metadata" poster="img/poster.jpg" src="trailer.mp4"></video>
   </section>
   <section>
     <h2>From the game</h2>
